@@ -23,3 +23,6 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 .vercel
+
+# Original video uploads; web-ready copies are in public/.
+.media-originals/

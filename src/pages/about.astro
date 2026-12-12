@@ -1,4 +1,5 @@
 ---
+import { mascot } from '../lib/media';
 import StudioLayout from '../layouts/StudioLayout.astro';
 import BrandLockup from '../components/studio/BrandLockup.astro';
 
@@ -64,7 +65,7 @@ const why = [
 			</div>
 			<div>
 				<BrandLockup size="about" />
-				<img src="/Aurix.jpg" alt="Brand campaign work by Orbitlee" loading="lazy" width="800" height="600" />
+				<img class="about-mascot" src={mascot(1)} alt="Orbitlee’s purple planet mascot waving hello" loading="lazy" width="720" height="720" />
 			</div>
 		</div>
 	</section>

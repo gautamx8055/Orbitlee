@@ -1,0 +1,14 @@
+---
+import { showreel } from '../../lib/media';
+---
+
+<section class="section">
+	<div class="container">
+		<p class="kicker">Studio reel</p>
+		<h2 class="h2">A little of the <em>Orbitlee orbit</em>.</h2>
+		<video class="portfolio-reel" controls playsinline preload="none" poster={showreel.poster} aria-label="Orbitlee portfolio animation">
+			<source src={showreel.src} type="video/mp4" />
+			<a href={showreel.src}>Watch the Orbitlee portfolio reel</a>
+		</video>
+	</div>
+</section>

@@ -1,7 +1,9 @@
 ---
 import StudioLayout from '../layouts/StudioLayout.astro';
 import HeroCast from '../components/studio/HeroCast.astro';
-import { featuredWork, servicePillars, clientNames, testimonials } from '../lib/content';
+import BrandLogos from '../components/studio/BrandLogos.astro';
+import PortfolioReel from '../components/studio/PortfolioReel.astro';
+import { featuredWork, servicePillars, testimonials } from '../lib/content';
 
 const marketing = servicePillars.filter((s) => s.lane === 'growth');
 const technology = servicePillars.filter((s) => s.lane === 'build');
@@ -161,16 +163,15 @@ const homeSchema = {
 		</div>
 	</section>
 
-	<div class="mark" role="region" aria-label="Clients">
-		<div class="mark__track">
-			{clientNames.map((name) => (
-				<span class="mark__item">{name}</span>
-			))}
-			{clientNames.map((name) => (
-				<span class="mark__item mark__item--loop" aria-hidden="true">{name}</span>
-			))}
+	<section class="section" style="padding-top: 0;">
+		<div class="container">
+			<p class="kicker">Our clients</p>
+			<h2 class="h2">Brands we’ve worked with.</h2>
+			<BrandLogos />
 		</div>
-	</div>
+	</section>
+
+	<PortfolioReel />
 
 	<section class="section section--center">
 		<div class="container">

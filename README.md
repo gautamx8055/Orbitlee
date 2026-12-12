@@ -43,6 +43,18 @@ All commands are run from the root of the project, from a terminal:
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
 # Orbitlee
 
+## Website media
+
+Portfolio categories and their assets are defined in `src/lib/media.ts`, using the
+`AI Videos`, `Shoot Edits`, `Graphics`, and `Examplaries` folders in `public/`.
+Client logos use `Brands Logo Worked With`; mascot poses use `Ofbitlee Mascot`.
+Keep sample creative in Exemplaries, separate from the client logo list.
+
+Public videos are browser-compatible H.264/AAC MP4s with fast-start metadata and
+JPG posters. The original video uploads are preserved locally in
+`.media-originals/`, which is excluded from Git and the website build. Mascots use
+smaller WebP copies of the supplied PNGs.
+
 ## Runway Lab (internal)
 
 `/lab/generate` is an internal, unlinked page for generating images/video with the

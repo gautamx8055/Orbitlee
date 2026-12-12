@@ -1,0 +1,11 @@
+---
+import { brandLogos } from '../../lib/media';
+---
+
+<ul class="brand-logos" aria-label="Brands we’ve worked with">
+	{brandLogos.map((brand) => (
+		<li class:list={['brand-logos__item', { 'brand-logos__item--dark': brand.dark }]}>
+			<img src={brand.src} alt={brand.name} loading="lazy" width="200" height="100" />
+		</li>
+	))}
+</ul>
